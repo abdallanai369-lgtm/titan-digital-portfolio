@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="alternate" hreflang="ar" href="../"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TITAN Digital | Systems and automation for small businesses</title>
+<meta name="description" content="Abdullah, software engineer in Egypt. Websites, booking pages, reminder systems and automation for clinics and small businesses.">
+<style>
+:root{--bg:#0b1624;--card:#13243a;--line:#223a57;--tx:#e8eef6;--mut:#9fb2c8;--acc:#2dd4bf;--acc2:#60a5fa;--ok:#34d399;--warn:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.8}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:#0b1624ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+nav b{font-size:18px;letter-spacing:.5px}nav div{display:flex;gap:18px;font-size:14px}nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--tx)}
+.hero{padding:72px 0 48px}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:0 0 14px}.hero h1 span{color:var(--acc)}
+.hero p{font-size:18px;color:var(--mut);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--acc);color:#04201c;font-weight:700;text-decoration:none;margin-inline-end:10px}
+.btn.o{background:none;border:1px solid var(--line);color:var(--tx)}
+section{padding:44px 0;border-top:1px solid var(--line)}h2{font-size:26px;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 24px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.c h3{margin:0;font-size:18px}.c p{margin:0;color:var(--mut);font-size:15px}
+.c img{border-radius:8px;border:1px solid var(--line);margin-bottom:4px;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.t{display:inline-block;align-self:flex-start;padding:2px 11px;border-radius:99px;font-size:12px;font-weight:700}
+.live{background:#064e3b;color:var(--ok)}.loc{background:#0c3a5e;color:var(--acc2)}.tpl{background:#4a3a0a;color:var(--warn)}
+.c a.l{margin-top:auto;font-size:14px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps li:before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#04201c;font-weight:700;margin-inline-end:8px}
+.note{background:#1a2c44;border-inline-start:4px solid var(--warn);border-radius:8px;padding:12px 16px;color:var(--mut);font-size:14px;margin-top:20px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:640px){nav div{gap:12px;font-size:13px}.hero{padding:44px 0 30px}.btn{display:block;margin:0 0 10px;text-align:center}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>TITAN Digital</b><div><a href="#work">Work</a><a href="#how">How I work</a><a href="#contact">Contact</a><a href="../" hreflang="ar" lang="ar">العربية</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<h1>Websites and systems that help your <span>small business</span> run on its own</h1>
+<p>I'm Abdullah, a software engineer in Egypt. I build booking pages, appointment reminders, and customer and invoice systems for clinics and shops, with no complicated subscriptions.</p>
+<a class="btn" href="#contact">Message me on WhatsApp</a><a class="btn o" href="#work">See the work</a>
+</div></header>
+
+<section id="work"><div class="w">
+<h2>Work</h2><p class="sub">Every project shows its real status: live online, tested on my own computer only, or a sample with demo data.</p>
+<div class="g">
+<article class="c"><img src="../assets/clinic-ui.png" alt="Clinic appointment reminder dashboard" loading="lazy"><span class="t loc">Tested locally</span><h3>Clinic appointment reminders</h3>
+<p>Records appointments and prepares reminders 24 hours and 2 hours before. It understands patient replies (1 to confirm, 2 to cancel). Sending is off by default and sends nothing.</p><p>The WhatsApp Cloud API was tested on a simulator only, not on the real Meta service. Screenshots use demo data.</p></article>
+<article class="c"><img src="../assets/book-ui-booked.png" alt="Appointment booking page" loading="lazy"><span class="t loc">Tested locally</span><h3>Appointment booking page</h3>
+<p>The patient picks a slot, books and gets a code, and can cancel with the code and phone number. It has double-booking protection and request limits. The page is in Arabic.</p></article>
+<article class="c"><img src="../assets/crm-pipeline.png" alt="Customer management system" loading="lazy"><span class="t live">Live demo</span><h3>TITAN CRM: customers and deals</h3>
+<p>Customers, sales stages, tasks and permissions per employee. Runs without external libraries. The interface is in Arabic only.</p>
+<a class="l" href="https://reliable-wisdom-production-f532e405.up.railway.app/" rel="noopener">Open the demo (read-only login: demo / demo12345)</a></article>
+<article class="c"><img src="../assets/erp-dash.png" alt="ERP dashboard" loading="lazy"><span class="t live">Live demo</span><h3>TITAN ERP: invoices and stock</h3>
+<p>Invoices, purchases, stock, expenses and reports, with the same permissions system. One company per database. The interface is in Arabic only.</p>
+<a class="l" href="https://titan-suite-demo-production.up.railway.app/" rel="noopener">Open the demo (same login)</a></article>
+<article class="c"><img src="../assets/hub-dashboard.png" alt="Dashboard of 21 automations" loading="lazy"><span class="t live">Live demo</span><h3>TITAN Hub: 21 automations</h3>
+<p>A dashboard where you try 21 small tools (replies, reports, data cleanup and more) right in the browser. These are fixed templates, not AI. The interface is in Arabic.</p>
+<a class="l" href="https://abdallanai369-lgtm.github.io/titan-digital-demos/hub/" rel="noopener">Try it</a></article>
+<article class="c"><span class="t live">Live site</span><h3>Clinic websites (samples)</h3>
+<p>Informational clinic sites from my first work. These are display samples, not real clients. Both sites are in Arabic.</p>
+<a class="l" href="https://alhudaandalnoorclinics.tiiny.site" rel="noopener">Al-Huda and Al-Noor Clinics</a><a class="l" href="https://alhayahcare-demo.tiiny.site" rel="noopener">Al-Hayah Care</a></article>
+</div>
+<div class="note">The ERP and CRM systems are available as demos only for now. The delivery-ready version has no listed price or final license yet.</div>
+</div></section>
+
+<section id="how"><div class="w"><h2>How I work</h2><p class="sub">Simple and clear.</p>
+<ol class="steps"><li><b>We talk</b><br>You tell me how your business runs and where the problem is.</li><li><b>I show you a sample</b><br>Try it yourself before you pay.</li><li><b>I adapt it to your business</b><br>Your names, hours and colors.</li><li><b>Handover and walkthrough</b><br>I hand over the code or run it for you, with an explanation.</li></ol>
+</div></section>
+
+<section id="contact"><div class="w"><h2>Contact</h2><p class="sub">WhatsApp is the fastest way. I will tell you honestly whether the work is a good fit.</p>
+<a class="btn" href="https://wa.me/201055365106">WhatsApp: +20 105 536 5106</a>
+<div class="note">Prices depend on the work and are set after we talk. No prices are listed on this page.</div>
+</div></section>
+
+<footer><div class="w">&copy; TITAN Digital. Screenshots on this page use demo data. No real customer data is shown.</div></footer>
+</body></html>
