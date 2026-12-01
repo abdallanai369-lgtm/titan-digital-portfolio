@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TITAN Digital | أنظمة وأتمتة للشركات الصغيرة</title>
+<meta name="description" content="عبدالله محمد، مهندس برمجيات. مواقع وصفحات حجز وأنظمة تذكير وأتمتة للعيادات والشركات الصغيرة في مصر.">
+<style>
+:root{--bg:#0b1624;--card:#13243a;--line:#223a57;--tx:#e8eef6;--mut:#9fb2c8;--acc:#2dd4bf;--acc2:#60a5fa;--ok:#34d399;--warn:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.8}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:#0b1624ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+nav b{font-size:18px;letter-spacing:.5px}nav div{display:flex;gap:18px;font-size:14px}nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--tx)}
+.hero{padding:72px 0 48px}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:0 0 14px}.hero h1 span{color:var(--acc)}
+.hero p{font-size:18px;color:var(--mut);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--acc);color:#04201c;font-weight:700;text-decoration:none;margin-inline-end:10px}
+.btn.o{background:none;border:1px solid var(--line);color:var(--tx)}
+section{padding:44px 0;border-top:1px solid var(--line)}h2{font-size:26px;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 24px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.c h3{margin:0;font-size:18px}.c p{margin:0;color:var(--mut);font-size:15px}
+.c img{border-radius:8px;border:1px solid var(--line);margin-bottom:4px;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.t{display:inline-block;align-self:flex-start;padding:2px 11px;border-radius:99px;font-size:12px;font-weight:700}
+.live{background:#064e3b;color:var(--ok)}.loc{background:#0c3a5e;color:var(--acc2)}.tpl{background:#4a3a0a;color:var(--warn)}
+.c a.l{margin-top:auto;font-size:14px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps li:before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#04201c;font-weight:700;margin-inline-end:8px}
+.note{background:#1a2c44;border-inline-start:4px solid var(--warn);border-radius:8px;padding:12px 16px;color:var(--mut);font-size:14px;margin-top:20px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:640px){nav div{gap:12px;font-size:13px}.hero{padding:44px 0 30px}.btn{display:block;margin:0 0 10px;text-align:center}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>TITAN Digital</b><div><a href="#work">الشغل</a><a href="#how">طريقة الشغل</a><a href="#contact">تواصل</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<h1>مواقع وأنظمة تخلّي <span>شغلك الصغير</span> يمشي لوحده</h1>
+<p>أنا عبدالله، مهندس برمجيات في مصر. بعمل صفحات حجز، تذكير مواعيد، وأنظمة عملاء وفواتير للعيادات والمحلات، بالعربي ومن غير اشتراكات معقدة.</p>
+<a class="btn" href="#contact">ابعتلي على واتساب</a><a class="btn o" href="#work">شوف الشغل</a>
+</div></header>
+
+<section id="work"><div class="w">
+<h2>الشغل</h2><p class="sub">كل مشروع عليه حالته الحقيقية: شغّال أونلاين، أو متجرّب على جهازي بس، أو نموذج بيانات تجريبية.</p>
+<div class="g">
+<article class="c"><img src="assets/clinic-ui.png" alt="لوحة تذكير مواعيد العيادة" loading="lazy"><span class="t loc">مختبر محليًا</span><h3>تذكير مواعيد العيادة</h3>
+<p>بيسجّل المواعيد ويجهّز تذكير قبلها بـ24 ساعة وساعتين، وبيفهم ردود المريض (1 تأكيد، 2 اعتذار). الإرسال افتراضيًا تجريبي ومش بيبعت حاجة.</p><p>واتساب Cloud API اتجرّب على محاكي بس، مش على Meta الحقيقي. صور الشاشة ببيانات تجريبية.</p></article>
+<article class="c"><img src="assets/book-ui-booked.png" alt="صفحة حجز موعد" loading="lazy"><span class="t loc">مختبر محليًا</span><h3>صفحة حجز مواعيد</h3>
+<p>المريض يختار الميعاد ويحجز ويحصل على كود، ويلغي بالكود ورقم الموبايل. فيها حماية من الحجز المزدوج وحدود للطلبات.</p></article>
+<article class="c"><img src="assets/crm-pipeline.png" alt="نظام إدارة العملاء" loading="lazy"><span class="t live">ديمو أونلاين</span><h3>TITAN CRM: إدارة العملاء والصفقات</h3>
+<p>عملاء، مراحل بيع، مهام، وصلاحيات لكل موظف. واجهة عربية. شغّال بدون مكتبات خارجية.</p>
+<a class="l" href="https://reliable-wisdom-production-f532e405.up.railway.app/" rel="noopener">افتح الديمو (دخول قراءة فقط: demo / demo12345)</a></article>
+<article class="c"><img src="assets/erp-dash.png" alt="لوحة ERP" loading="lazy"><span class="t live">ديمو أونلاين</span><h3>TITAN ERP: فواتير ومخزون</h3>
+<p>فواتير، مشتريات، مخزون، مصروفات وتقارير. شغّال بنفس نظام الصلاحيات. شركة واحدة لكل قاعدة بيانات، والواجهة بالعربي فقط.</p>
+<a class="l" href="https://titan-suite-demo-production.up.railway.app/" rel="noopener">افتح الديمو (نفس بيانات الدخول)</a></article>
+<article class="c"><img src="assets/hub-dashboard.png" alt="لوحة 21 أتمتة" loading="lazy"><span class="t live">ديمو أونلاين</span><h3>TITAN Hub: 21 أتمتة</h3>
+<p>لوحة تجرّب فيها 21 أداة صغيرة (ردود، تقارير، تنظيف بيانات...) مباشرة في المتصفح. دي نماذج بقوالب ثابتة، مش ذكاء اصطناعي.</p>
+<a class="l" href="https://abdallanai369-lgtm.github.io/titan-digital-demos/hub/" rel="noopener">جرّبها</a></article>
+<article class="c"><span class="t live">موقع أونلاين</span><h3>مواقع عيادات (نماذج)</h3>
+<p>مواقع تعريفية لعيادات، من أول شغلي. دي نماذج عرض مش عملاء حقيقيين.</p>
+<a class="l" href="https://alhudaandalnoorclinics.tiiny.site" rel="noopener">عيادات الهدى والنور</a><a class="l" href="https://alhayahcare-demo.tiiny.site" rel="noopener">الحياة كير</a></article>
+</div>
+<div class="note">أنظمة الـERP والـCRM متاحة كديمو فقط حاليًا. النسخة الجاهزة للتسليم لسه مش معروض لها سعر ولا ترخيص نهائي.</div>
+</div></section>
+
+<section id="how"><div class="w"><h2>طريقة الشغل</h2><p class="sub">بسيطة وواضحة.</p>
+<ol class="steps"><li><b>نتكلم</b><br>بتقولّي شغلك بيمشي إزاي والمشكلة فين.</li><li><b>أوريك نموذج</b><br>تجرّب بنفسك قبل ما تدفع.</li><li><b>أظبطه على شغلك</b><br>الأسماء والمواعيد والألوان بتاعتك.</li><li><b>تسليم وشرح</b><br>تسليم الكود أو تشغيله، مع شرح بالعربي.</li></ol>
+</div></section>
+
+<section id="contact"><div class="w"><h2>تواصل</h2><p class="sub">أسرع طريقة واتساب. بكلمك وأقولك لو الشغل مناسب ولا لأ.</p>
+<a class="btn" href="https://wa.me/201055365106">واتساب: 01055365106</a>
+<div class="note">الأسعار بتتحدد حسب الشغل بعد ما نتكلم. مفيش أسعار معلنة على الصفحة دي.</div>
+</div></section>
+
+<footer><div class="w">© TITAN Digital. صور الشاشة في الصفحة ببيانات تجريبية، مفيش بيانات عملاء حقيقيين.</div></footer>
+</body></html>
